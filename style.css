@@ -1,0 +1,145 @@
+*
+{
+margin:0;
+padding: 0; 
+box-sizing: border-box;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+
+body
+{
+    line-height: 1.4;
+    color:#0d0c0c;
+}
+
+.hero
+{
+    background:rgb(81, 109, 235);
+    color:rgb(243, 241, 245);
+    min-height: 100vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+.profile
+{   width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.hero h1 span
+{
+    color:#0d0d0d;
+}
+
+.hero h1
+{
+    font-size: 2.8rem;
+}
+.hero h2
+{
+    margin:10px 0;
+    font-weight:500;
+}
+
+.hero p
+{
+    max-width:800px;
+    margin:20px auto;
+}   
+.buttons
+{
+    margin-top: 20px;
+}
+.btn
+{
+    padding: 12px 25px;
+    margin: 5px;
+    text-decoration:none;
+    border-radius: 25px;
+    font-weight:bold;
+}
+
+.primary
+{
+    background: #facc15;
+    color: #000;
+}
+
+
+section
+{
+    padding:60px 20px;
+    text-align: center;
+    background-color: #9bdaf7;
+}
+
+section h2
+{
+    margin-bottom: 20px;
+    color:#1e40af;
+
+}
+
+.skills
+{
+    background:#dc9ac7;
+    padding:10px 20px;
+    margin:10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.skills-list
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.internship
+{
+    background-color: aqua;
+}
+.internship h2
+{
+    color:rgb(119, 28, 153);
+    background-color: burlywood;
+    display: inline;
+}
+.contact
+{
+    background-color: rgb(36, 246, 71);
+}
+.contact h2{
+    color: #523f84;
+    background-color: bisque;
+    display: inline;
+}
+.contact p
+{
+    margin:8px 0;
+    background: #edbf09;
+    display:block;
+    color:rgb(8, 2, 2);
+}
+
+.copy p
+{
+    background: #1e40af;
+    color:white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media(max-width:768px)
+{
+    .hero h1{
+        font-size: 2rem;
+        color:red;
+        background-color: yellow;
+    }
+}
